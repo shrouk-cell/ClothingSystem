@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Smart Clothing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h2>Smart Clothing</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="custom-design.html">Custom Design</a></li>
+            <li><a href="login.html">Login / Register</a></li>
+            <li><a href="cart.html">Cart 🛒</a></li>
+        </ul>
+    </nav>
+
+    <main class="products">
+        <h1>Our Products</h1>
+        <form id="productSearchForm" class="product-search" role="search">
+            <label class="visually-hidden" for="productSearch">Search products</label>
+            <input id="productSearch" type="search" placeholder="Search by product name or description...">
+            <button type="submit" class="btn">Search</button>
+            <button type="button" id="clearProductSearch" class="btn btn-secondary">Clear</button>
+        </form>
+        <p id="searchMessage" class="search-message" aria-live="polite"></p>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="men">Men</button>
+            <button class="filter-btn" data-filter="women">Women</button>
+            <button class="filter-btn" data-filter="kids">Kids</button>
+            <button class="filter-btn" data-filter="accessories">Accessories</button>
+        </div>
+
+        <div class="product-container" aria-live="polite"><p>Loading products...</p></div>
+    </main>
+
+    <footer>
+        <p>© 2026 Smart Custom Clothing. All Rights Reserved.</p>
+    </footer>
+
+    <script src="products.js"></script>
+
+    <script src="auth-ui.js"></script>
+</body>
+</html>

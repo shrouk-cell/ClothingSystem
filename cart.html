@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Smart Clothing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Smart Clothing</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="custom-design.html">Custom Design</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+    </nav>
+
+    <section class="cart-page">
+        <h1>Shopping Cart</h1>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-total">
+            <h2>Total: EGP <span id="cartTotal">0</span></h2>
+            <button id="checkoutButton" type="button">Proceed to Checkout</button>
+        </div>
+    </section>
+
+    <script src="cart.js"></script>
+
+
+    <script src="auth-ui.js"></script>
+</body>
+</html>

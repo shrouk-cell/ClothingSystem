@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Smart Clothing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Smart Clothing</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="custom-design.html">Custom Design</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+    </nav>
+
+    <main class="checkout-page">
+        <h1>Complete Your Order</h1>
+
+        <div class="checkout-layout">
+            <form id="checkoutForm" class="checkout-form">
+
+                <h2>Customer Information</h2>
+
+                <label for="customerName">Full Name</label>
+                <input type="text" id="customerName" required minlength="3" placeholder="Enter your full name">
+
+                <label for="customerEmail">Email Address</label>
+                <input type="email" id="customerEmail" required placeholder="Enter your email">
+
+                <label for="customerPhone">Phone Number</label>
+                <input type="tel" id="customerPhone" required minlength="8" placeholder="Enter your phone number">
+
+                <label for="customerAddress">Delivery Address</label>
+                <textarea id="customerAddress" required minlength="8" placeholder="Enter your full address"></textarea>
+
+                <label for="customerCity">City</label>
+                <input type="text" id="customerCity" required placeholder="Enter your city">
+
+                <h2>Payment Method</h2>
+
+                <label class="payment-option">
+                    <input type="radio" name="paymentMethod" value="Cash on Delivery" checked>
+                    Cash on Delivery
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="paymentMethod" value="Pay on Pickup">
+                    Pay on Pickup
+                </label>
+
+                <button type="submit" class="btn checkout-submit">
+                    Place Order
+                </button>
+
+                <a href="cart.html" class="back-to-cart">Back to Cart</a>
+            </form>
+
+            <section class="order-summary">
+                <h2>Order Summary</h2>
+                <div id="checkoutItems"></div>
+
+                <div class="summary-total">
+                    <span>Total:</span>
+                    <strong>EGP <span id="checkoutTotal">0.00</span></strong>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Smart Custom Clothing. All Rights Reserved.</p>
+    </footer>
+
+    <script src="checkout.js"></script>
+
+    <script src="auth-ui.js"></script>
+</body>
+</html>

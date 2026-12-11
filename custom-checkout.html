@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Custom Order Checkout - Clozex</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.custom-checkout{max-width:760px;margin:40px auto;padding:28px;background:#fff;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.08)}
+.custom-checkout form{display:grid;gap:12px}.custom-checkout label{font-weight:600}
+.custom-checkout input,.custom-checkout textarea,.custom-checkout select{width:100%;box-sizing:border-box;padding:12px;border:1px solid #ccc;border-radius:7px}
+.custom-checkout button{padding:14px;background:#222;color:#fff;border:0;border-radius:8px;font-weight:bold;cursor:pointer}
+.review-note{background:#f5f5f5;padding:15px;border-radius:8px;line-height:1.5}
+</style>
+</head>
+<body>
+<nav class="navbar"><div class="logo">Smart Clothing</div><ul>
+<li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="custom-design.html">Custom Design</a></li>
+</ul></nav>
+<main class="custom-checkout">
+<h1>Complete Your Custom Order</h1>
+<p>Enter your contact and delivery information.</p>
+<div class="review-note"><strong>Price confirmation:</strong> Your design, fabric, and measurements will be reviewed by our team. The final price will be shared with you before the order is confirmed for production. No payment is collected at this stage.</div>
+<form id="customCheckoutForm">
+<label for="customerName">Full Name</label><input id="customerName" name="customer_name" required minlength="3" maxlength="100">
+<label for="customerEmail">Email Address</label><input id="customerEmail" name="customer_email" type="email" required maxlength="150">
+<label for="customerPhone">Phone Number</label><input id="customerPhone" name="customer_phone" type="tel" required minlength="8" maxlength="20">
+<label for="customerAddress">Delivery Address</label><textarea id="customerAddress" name="shipping_address" required minlength="8"></textarea>
+<label for="customerCity">City</label><input id="customerCity" name="customer_city" required maxlength="100">
+<label for="paymentMethod">Preferred Payment Method</label>
+<select id="paymentMethod" name="payment_method" required><option value="Cash on Delivery">Cash on Delivery</option><option value="Pay on Pickup">Pay on Pickup</option></select>
+<button type="submit" id="confirmCustomOrder">Submit Custom Order</button>
+</form>
+</main>
+<script src="custom-checkout.js"></script>
+
+    <script src="auth-ui.js"></script>
+</body></html>

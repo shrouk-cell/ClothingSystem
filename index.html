@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Clothing - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <h2>Smart Clothing</h2>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="custom-design.html">Custom Design</a></li>
+            <li><a href="login.html">Login / Register</a></li>
+            <li><a href="cart.html">Cart 🛒</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to Smart Custom Clothing</h1>
+        <p>Discover your style. Customize your clothes. Wear your design.</p>
+
+        <form class="home-search" action="products.html" method="get" role="search">
+            <label class="visually-hidden" for="homeSearch">Search products</label>
+            <input id="homeSearch" name="search" type="search" placeholder="Search for a product...">
+            <button class="btn" type="submit">Search</button>
+        </form>
+        <a href="products.html" class="btn">Explore Products</a>
+        <a href="custom-design.html" class="btn">Create Your Design</a>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products" id="products">
+        <h2>Featured Products</h2>
+        <div class="product-container" id="featuredProducts"></div>
+        <a href="products.html" class="btn">See All Products</a>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2>Shop By Category</h2>
+
+        <div class="category-container">
+            <div class="category-card">
+                <h3>Men</h3>
+                <a href="products.html" class="btn">Explore</a>
+            </div>
+
+            <div class="category-card">
+                <h3>Women</h3>
+                <a href="products.html" class="btn">Explore</a>
+            </div>
+
+            <div class="category-card">
+                <h3>Accessories</h3>
+                <a href="products.html" class="btn">Explore</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Design -->
+    <section class="custom-design">
+        <h2>Create Your Own Clothing Design</h2>
+        <p>Choose your clothing type, color, size and measurements.</p>
+        <a href="custom-design.html" class="btn">Start Customizing</a>
+    </section>
+
+    <!-- Account and Cart -->
+    <section class="custom-design">
+        <h2>Ready to Shop?</h2>
+        <p>Sign in to your account or check the products in your cart.</p>
+        <a href="login.html" class="btn">Login / Register</a>
+        <a href="cart.html" class="btn">Open My Cart</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Smart Custom Clothing. All Rights Reserved.</p>
+    </footer>
+
+    <script src="home.js"></script>
+
+    <script src="auth-ui.js"></script>
+</body>
+</html>

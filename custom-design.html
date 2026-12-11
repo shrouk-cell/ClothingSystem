@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Design</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .custom-design-page {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 30px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+        }
+        .custom-design-page h1,
+        .custom-design-page > p {
+            text-align: center;
+        }
+        .custom-design-page form {
+            display: grid;
+            gap: 16px;
+        }
+        .custom-design-page label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+        .custom-design-page input,
+        .custom-design-page select,
+        .custom-design-page textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+        .custom-design-page textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        .measurement-section {
+            padding: 20px;
+            background: #f7f7f7;
+            border-radius: 10px;
+        }
+        .measurement-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 15px;
+        }
+        .measurement-note {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+        .custom-design-page button {
+            padding: 14px;
+            background: #222;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .custom-design-page button:hover {
+            background: #555;
+        }
+        #measurementMessage {
+            color: #555;
+            font-size: 14px;
+        }
+        @media (max-width: 600px) {
+            .custom-design-page {
+                margin: 20px 12px;
+                padding: 18px;
+            }
+            .measurement-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Smart Clothing</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="custom-design.html">Custom Design</a></li>
+            <li><a href="login.html">Login / Register</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+    </nav>
+
+    <main class="custom-design-page">
+        <h1>Create Your Custom Design</h1>
+        <p>Choose your clothing type and enter your measurements.</p>
+
+        <form id="customDesignForm">
+
+            <div>
+                <label for="clothingType">Clothing Type</label>
+                <select id="clothingType" required>
+                    <option value="">Choose clothing type</option>
+                    <option value="tshirt">T-Shirt</option>
+                    <option value="shirt">Shirt</option>
+                    <option value="hoodie">Hoodie</option>
+                    <option value="jacket">Jacket</option>
+                    <option value="pants">Pants / Jeans</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="fabric">Choose Fabric Type</label>
+                <select id="fabric" required>
+                    <option value="">Choose a clothing type first</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="color">Choose Color</label>
+                <select id="color" required>
+                    <option value="">Choose color</option>
+                    <option value="Black">Black</option>
+                    <option value="White">White</option>
+                    <option value="Blue">Blue</option>
+                    <option value="Red">Red</option>
+                    <option value="Gray">Gray</option>
+                    <option value="Green">Green</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="size">Choose Size</label>
+                <select id="size" required>
+                    <option value="">Choose size</option>
+                    <option value="S">Small (S)</option>
+                    <option value="M">Medium (M)</option>
+                    <option value="L">Large (L)</option>
+                    <option value="XL">Extra Large (XL)</option>
+                    <option value="Custom">Custom Measurements</option>
+                </select>
+            </div>
+
+            <section class="measurement-section">
+                <h2>Body Measurements</h2>
+                <p class="measurement-note">
+                    Enter your measurements in centimeters (cm). The required fields will change according to your clothing type.
+                </p>
+
+                <div id="measurementFields" class="measurement-grid">
+                    <p id="measurementMessage">Choose a clothing type to see its measurements.</p>
+                </div>
+            </section>
+
+            <div>
+                <label for="designImage">Upload Design Image (Optional)</label>
+                <input type="file" id="designImage" accept="image/*">
+            </div>
+
+            <div>
+                <label for="notes">Additional Notes</label>
+                <textarea id="notes" placeholder="Write any additional details about your design..."></textarea>
+            </div>
+
+            <button type="submit">Submit Design</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026 Smart Custom Clothing & Tailoring Management System</p>
+    </footer>
+
+    <script src="custom-design.js"></script>
+
+    <script src="auth-ui.js"></script>
+</body>
+</html>
